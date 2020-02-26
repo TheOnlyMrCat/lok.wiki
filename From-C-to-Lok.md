@@ -24,4 +24,4 @@ run 1 (args: string[]) >=> {}
 run () >=> {}
 ```
 
-Multiple `run` blocks with the same number are accepted, however, the order they are executed in is unspecified. There can be only one numberless `run` block.
+`run` blocks execute in order of number given, with the numberless one being run last.
